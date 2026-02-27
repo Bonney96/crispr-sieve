@@ -1,0 +1,88 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pixi *)",
+      "Bash(pixi:*)",
+
+      "Bash(nextflow *)",
+      "Bash(nextflow:*)",
+
+      "Bash(python3 *)",
+      "Bash(python3:*)",
+      "Bash(python *)",
+      "Bash(python:*)",
+
+      "Bash(pytest *)",
+      "Bash(pytest:*)",
+
+      "Bash(pip3 *)",
+      "Bash(pip3:*)",
+      "Bash(pip *)",
+      "Bash(pip:*)",
+
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git add*)",
+      "Bash(git commit*)",
+      "Bash(git show*)",
+      "Bash(git branch*)",
+      "Bash(git stash*)",
+      "Bash(git restore*)",
+      "Bash(git fetch*)",
+      "Bash(git pull*)",
+
+      "Bash(ls *)",
+      "Bash(ls)",
+      "Bash(ls:*)",
+      "Bash(find *)",
+      "Bash(find:*)",
+      "Bash(mkdir *)",
+      "Bash(touch *)",
+      "Bash(cp *)",
+      "Bash(mv *)",
+      "Bash(rm *)",
+      "Bash(chmod *)",
+      "Bash(cat *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(wc *)",
+      "Bash(echo *)",
+      "Bash(grep *)",
+      "Bash(rg *)",
+      "Bash(sed *)",
+      "Bash(awk *)",
+      "Bash(sort *)",
+      "Bash(uniq *)",
+      "Bash(cut *)",
+      "Bash(tee *)",
+      "Bash(xargs *)",
+      "Bash(which *)",
+      "Bash(env *)",
+      "Bash(export *)",
+      "Bash(source *)",
+      "Bash(bash *)",
+      "Bash(sh *)",
+
+      "Bash(samtools *)",
+      "Bash(samtools:*)",
+      "Bash(bcftools *)",
+      "Bash(bcftools:*)",
+
+      "Bash(java *)",
+      "Bash(java:*)",
+
+      "Bash(docker *)",
+      "Bash(docker:*)",
+
+      "Bash(curl *)",
+      "Bash(wget *)",
+
+      "Bash(make *)",
+      "Bash(make)",
+
+      "Bash(task-master *)",
+      "Bash(gh *)"
+    ]
+  }
+}
